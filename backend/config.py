@@ -91,7 +91,7 @@ security_manager = SecurityManager()
 rag_history = RAGChatHistory()
 
 # API Configuration
-genai.configure(api_key="AIzaSyD5fs5IcbPTAbvaW63czR8Aq8pmY_POkhw")
+genai.configure(api_key="A")
 
 # Timeouts (seconds)
 DEFAULT_TIMEOUT = 30
