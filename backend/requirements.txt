@@ -1,0 +1,11 @@
+# Backend Requirements
+fastapi>=0.104.0
+uvicorn>=0.24.0
+python-dotenv>=1.0.0
+requests>=2.28.0
+pydantic>=2.4.0
+
+# RAG System (optional but recommended)
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.0
+numpy>=1.21.0

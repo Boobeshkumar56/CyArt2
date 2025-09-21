@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CYART AI Terminal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="logo-text">CYART Terminal</span>
+                </div>
+                <div class="header-controls">
+                    <button id="clearChatBtn" class="control-btn">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+                        </svg>
+                        <span>Clear Chat</span>
+                    </button>
+                    <button id="dailyRoutineBtn" class="control-btn">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 6v6l4 2"/>
+                        </svg>
+                        <span>Daily Routine</span>
+                    </button>
+                    <div class="mode-switcher">
+                        <button class="mode-btn active" data-mode="ask">
+                            <span>Ask Mode</span>
+                        </button>
+                        <button class="mode-btn" data-mode="agent">
+                            <span>Agent Mode</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Chat Area -->
+        <main class="chat-container">
+            <div class="chat-messages" id="chatMessages">
+                <div class="welcome-message">
+                    <h2>CYART Terminal</h2>
+                    <p>Professional AI terminal for cybersecurity and system administration</p>
+                    <p>Choose Ask Mode for single commands or Agent Mode for multi-task automation</p>
+                </div>
+            </div>
+            
+            <!-- Input Area -->
+            <div class="input-container">
+                <div class="input-wrapper">
+                    <textarea 
+                        id="messageInput" 
+                        placeholder="Type your message here..." 
+                        rows="1"
+                        maxlength="4000"
+                        spellcheck="true"
+                        autofocus
+                    ></textarea>
+                    <button id="sendButton" class="send-btn" disabled>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                            <path d="M.5 1.163A1 1 0 0 1 1.97.28l12.868 6.837a1 1 0 0 1 0 1.766L1.969 15.72A1 1 0 0 1 .5 14.836V10.33a1 1 0 0 1 .816-.983L8.5 8 1.316 6.653A1 1 0 0 1 .5 5.67V1.163Z"/>
+                        </svg>
+                    </button>
+                    <button id="emergencyStopBtn" class="emergency-stop-btn" title="Emergency Stop" tabindex="0">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="8" cy="8" r="7" stroke="#d32f2f" fill="#d32f2f"/>
+                            <line x1="5" y1="8" x2="11" y2="8" stroke="#fff" stroke-width="2"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="input-footer">
+                    <span class="character-count">0/4000</span>
+                    <span class="current-mode" id="currentMode">Ask Mode Active</span>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

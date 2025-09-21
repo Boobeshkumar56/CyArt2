@@ -15,7 +15,16 @@ build/
 *.tmp
 *.swp
 *.swo
-*.DS_Store
+
+# Node/Electron
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+electron-builder.yaml
+*.asar
 
 # Virtual environments
 venv/
@@ -32,5 +41,14 @@ venv/
 Thumbs.db
 .DS_Store
 
-# Gemini API key
+# Sensitive/config files
 .env
+.env.*
+config.json
+secrets.json
+chat_embeddings.db
+todo_tasks.json
+
+# Gemini/OpenAI/other API keys
+.apikey
+.secret
